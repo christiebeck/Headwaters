@@ -374,6 +374,10 @@
         transform: none;
       }
     }
+    a.skill {
+  text-decoration: none;
+  display: inline-block;
+}
   </style>
 </head>
 
@@ -629,10 +633,9 @@
              role="group"
              aria-label="Filter projects by expertise">
 
-          <button class="skill" data-filter="strategy"
-                  aria-pressed="false">
-            Learning strategy
-          </button>
+          <a class="skill" href="/portfolio/expertise/learning-strategy.html">
+  Learning strategy
+</a>
 
           <button class="skill" data-filter="assessment"
                   aria-pressed="false">
@@ -745,7 +748,7 @@
                  data-tags="strategy management ai">
 
           <h3>
-            <a href="https://app.notion.com/p/65027e77c1664643a7b5631d2eed1316">
+            <a href="/portfolio/expertise/learning-strategy.html">
               My Learning Strategy
             </a>
           </h3>
@@ -1048,7 +1051,7 @@
   </footer>
 
   <script>
-    const buttons = document.querySelectorAll('.skill');
+    const buttons = document.querySelectorAll('button[data-filter]');
     const projects = document.querySelectorAll('.project-entry');
     const categories = document.querySelectorAll('.category');
     const status = document.getElementById('filter-status');
