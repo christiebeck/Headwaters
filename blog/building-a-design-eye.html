@@ -1,2 +1,403 @@
-<h1>Building a Design Eye</h1>
-<p>Finding inspiration in other designers' work.</p>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Building a Design Eye | Headwaters</title>
+
+<meta name="description" content="Finding inspiration in other instructional designers' work, experimenting with vibe coding, and exploring what's possible.">
+
+<style>
+:root {
+    --background: #ffffff;
+    --text: #202b36;
+    --muted: #526171;
+    --accent: #356f91;
+    --light: #f1f5f8;
+    --border: #dce5eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    min-height: 86px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.brand {
+    font-size: 1.55rem;
+    font-weight: 750;
+    letter-spacing: -0.06em;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--muted);
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="true"] {
+    color: var(--accent);
+}
+
+.article-container {
+    width: min(780px, 90%);
+    margin: 0 auto;
+    padding: 55px 0 75px;
+}
+
+.back-link {
+    color: var(--accent);
+    font-size: 0.9rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    letter-spacing: -0.045em;
+    line-height: 1.1;
+    margin: 0 0 16px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    color: var(--muted);
+    margin: 0 0 20px;
+}
+
+.article-meta {
+    font-size: 0.9rem;
+    color: var(--muted);
+    padding-bottom: 28px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid var(--border);
+}
+
+.article-body {
+    font-size: 1.08rem;
+    line-height: 1.85;
+}
+
+.article-body p {
+    margin: 0 0 24px;
+}
+
+.article-body h2 {
+    font-size: 1.65rem;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+    margin: 42px 0 20px;
+}
+
+.article-body a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+}
+
+.game-section {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 36px 0;
+}
+
+.game-section h2 {
+    margin: 0 0 8px;
+    font-size: 1.4rem;
+}
+
+.game-section .game-description {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.game-frame {
+    width: 100%;
+    height: 880px;
+    border: 0;
+    border-radius: 10px;
+    background: white;
+    display: block;
+}
+
+.game-link {
+    display: inline-block;
+    font-size: 0.9rem;
+    margin-top: 16px;
+}
+
+.resources {
+    background: var(--light);
+    border-radius: 12px;
+    padding: 28px;
+    margin: 32px 0;
+}
+
+.resources h2 {
+    font-size: 1.3rem;
+    margin: 0 0 16px;
+}
+
+.resources ul {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.resources li {
+    margin-bottom: 14px;
+}
+
+.resources li:last-child {
+    margin-bottom: 0;
+}
+
+.article-end {
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+    padding-top: 28px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 20px 0;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .article-container {
+        padding-top: 32px;
+    }
+
+    .article-body {
+        font-size: 1rem;
+    }
+
+    .game-section {
+        padding: 12px;
+    }
+
+    .game-frame {
+        height: 780px;
+    }
+
+    .resources {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="container" aria-label="Main navigation">
+        <a class="brand" href="/">headwaters.</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/resume.html">Resume</a>
+            <a href="/portfolio.html">Portfolio</a>
+            <a href="/blog/" aria-current="true">Blog</a>
+        </div>
+    </nav>
+</header>
+
+<main class="article-container">
+
+    <a class="back-link" href="/blog/">
+        &larr; Back to Blog
+    </a>
+
+    <article>
+
+        <div class="eyebrow">Professional Development</div>
+
+        <h1>Building a Design Eye</h1>
+
+        <p class="subtitle">
+            Finding inspiration in other designers’ work.
+        </p>
+
+        <div class="article-meta">
+            By Christie Beck &middot;
+            <time datetime="2026-11-29">November 29, 2026</time>
+        </div>
+
+        <div class="article-body">
+
+            <p>As instructional designers, we spend a lot of time creating learning experiences. But something I’ve found that has really helped me grow and think beyond my limits has been exploring what other people have created. Sometimes I need inspiration for a specific project, but most of the time I’m just curious about what other designers are doing. I want to know how others are using new technology, or pushing the boundaries of current technology. How are they approaching a similar challenge and seeing it in a new way?</p>
+
+            <p>One of my favorite places to explore other designers’ work is the Articulate E-Learning Heroes Challenges. I enjoy seeing how different designers approach the same challenge, particularly when someone creates something I didn't realize was possible with the same tools I use.</p>
+
+            <p>Several months ago, I was scrolling through the elearning challenges and I found this one: <a href="https://community.articulate.com/category/e-learning-challenges/discussions/rise-code-block-525" target="_blank" rel="noopener noreferrer">Vibing with the Code Block in Rise.</a> I looked through some of the things people were able to create and read some of the explanation of how they did it. There was one post (I can’t seem to find it now) where the designer didn’t have a ton of success, but documented their exchange with Chat GPT and showed their use of prompts to get the result. That was particularly helpful and empowering to show me exactly how easy it is to vibe code.</p>
+
+            <p>I tend to be a person who jumps right in and tries things without much research, I learn best by doing (how do you think I built this website? ;)). So, I got right to chat GPT and started! I had seen someone create a memory game, so that’s where I decided to start (see my memory game below). It didn’t take very long before I had something I was excited to share with my coworkers.</p>
+
+            <section class="game-section" aria-labelledby="game-heading">
+
+                <h2 id="game-heading">
+                    My First Vibe Coding Experiment
+                </h2>
+
+                <p class="game-description">
+                    Try my memory game. Flip the cards to find all eight matching pairs.
+                </p>
+
+                <iframe
+                    class="game-frame"
+                    src="/demos/memory-game"
+                    title="Interactive memory matching game"
+                    loading="lazy">
+                </iframe>
+
+                <a class="game-link"
+                   href="/demos/memory-game"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open the game in a new tab &nearr;
+                </a>
+
+            </section>
+
+            <h2>Make time to experiment</h2>
+
+            <p>Since creating that first memory game, I’ve continued to experiment with vibe coding. I even have a Rise course dedicated entirely to testing out ideas and seeing what I can create. Not everything I make has an immediate application, and that's okay. Sometimes the purpose is simply to learn something new.</p>
+
+            <p>As instructional designers, I think we need to be intentional about making time for this kind of experimentation. Technology is changing rapidly, and so are the possibilities for what we can create. If we only explore new tools when a project requires us to, we’re limiting ourselves to the solutions we already know.</p>
+
+            <p>There’s a lot of conversation in the instructional design community right now about AI and its role in our work. Rather than resisting it, I think we should be actively exploring where and how it can be useful in our existing processes. Where can it help us work more efficiently? What limitations can it help us overcome? What can we create now that we couldn’t create before?</p>
+
+            <p>Not every tool that comes along will be useful, and not every experiment will be successful. But it’s difficult to make informed decisions about technology we haven’t taken the time to explore.</p>
+
+            <h2>Try something new</h2>
+
+            <p>My challenge to you is to spend some time exploring what other designers are creating. Find something that makes you curious, challenges your understanding of what’s possible, or makes you wonder how it was built. Then try it yourself.</p>
+
+            <p>You don’t need a project, a deadline, or even a particularly good idea. You just need a little curiosity and a willingness to experiment.</p>
+
+            <section class="resources" aria-labelledby="resources-heading">
+
+                <h2 id="resources-heading">
+                    Here are a few places to get started:
+                </h2>
+
+                <ul>
+                    <li>
+                        <a href="https://community.articulate.com/category/e-learning-challenges"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Articulate E-Learning Heroes Challenges
+                        </a>
+                        – Explore how other designers approach common design challenges.
+                    </li>
+
+                    <li>
+                        <a href="https://community.articulate.com/category/e-learning-challenges/discussions/rise-code-block-525"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Vibing with the Code Block in Rise
+                        </a>
+                        – The challenge that inspired my first vibe coding experiment.
+                    </li>
+
+                    <li>
+                        <a href="https://chatgpt.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            ChatGPT
+                        </a>
+                        – Try describing a simple interaction you’d like to create and see where the conversation takes you.
+                    </li>
+                </ul>
+
+            </section>
+
+            <p>And if you’re not sure where to start, try what I did. Ask AI to help you build a simple memory game. See if you can get it working, customize it, and make it your own.</p>
+
+            <p>You never know when something you learn today will become the solution to a problem you encounter six months from now.</p>
+
+        </div>
+
+    </article>
+
+    <div class="article-end">
+        <a class="back-link" href="/blog/">
+            &larr; Back to Blog
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <div class="container">
+        &copy; 2026 Headwaters &middot; Christie Beck
+    </div>
+</footer>
+
+</body>
+</html>
