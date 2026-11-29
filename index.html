@@ -279,15 +279,26 @@ a.skill:focus-visible {
     
 /* Why Headwaters section */
 
+
+/* Why Headwaters section */
+
 .why-headwaters {
   grid-column: 1 / -1;
-  margin: 24px 0;
-  padding: 20px;
+  margin: -20px 0 24px;
+  padding: 32px 40px;
   background: linear-gradient(
     135deg, #f1f5f8 0%, #dce5eb 100%
   );
   border-left: 4px solid #356f91;
   border-radius: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: stretch;
+}
+
+.headwaters-text {
+  min-width: 0;
 }
 
 .why-headwaters h2 {
@@ -299,8 +310,9 @@ a.skill:focus-visible {
 .why-headwaters p {
   color: #526171;
   font-size: 1rem;
-  line-height: 1.8;
-  max-width: 80%;
+  line-height: 1.7;
+  width: 100%;
+  max-width: none;
   margin: 0 0 16px;
 }
 
@@ -311,13 +323,33 @@ a.skill:focus-visible {
   margin-bottom: 0;
 }
 
-@media (max-width: 600px) {
-  .why-headwaters {
-    padding: 24px;
-    margin: 32px 0;
-  }
+.headwaters-image {
+  position: relative;
+  min-height: 250px;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
+.headwaters-image img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .why-headwaters {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    margin: 0 0 24px;
+    gap: 24px;
+  }
+
+  .headwaters-image {
+    min-height: 220px;
+  }
+}
+    
   </style>
 </head>
 
@@ -413,35 +445,47 @@ a.skill:focus-visible {
 
       </div>
     
+
 <section class="why-headwaters" id="why-headwaters">
 
-  <h2>Why Headwaters?</h2>
+  <div class="headwaters-text">
 
-  <p>
-    Headwaters are the origins of a river — where water
-    begins its journey, gathering momentum, changing
-    course, and joining with other streams along the way.
-  </p>
+    <h2>Why Headwaters?</h2>
 
-  <p>
-    I've always thought of my mind in much the same way.
-    Ideas are constantly flowing, churning, intersecting,
-    and evolving. One question leads to another. One idea
-    sparks something entirely different. I'm always curious
-    about what could be done differently, what could be
-    done better, and what I haven't explored yet.
-  </p>
+    <p>
+      Headwaters are the origins of a river — where water
+      begins its journey, gathering momentum, changing
+      course, and joining with other streams along the way.
+    </p>
 
-  <p>
-    Headwaters is a place for those ideas to take shape.
-    It's where I share my work, experiment with new
-    approaches, reflect on my experiences, and explore
-    the possibilities of learning design.
-  </p>
+    <p>
+      I've always thought of my mind in much the same way.
+      Ideas are constantly flowing, churning, intersecting,
+      and evolving. One question leads to another. One idea
+      sparks something entirely different. I'm always curious
+      about what could be done differently, what could be
+      done better, and what I haven't explored yet.
+    </p>
 
-  <p class="closing-line">
-    Like a river, it's always moving forward.
-  </p>
+    <p>
+      Headwaters is a place for those ideas to take shape.
+      It's where I share my work, experiment with new
+      approaches, reflect on my experiences, and explore
+      the possibilities of learning design.
+    </p>
+
+    <p class="closing-line">
+      Like a river, it's always moving forward.
+    </p>
+
+  </div>
+
+  <div class="headwaters-image">
+    <img
+      src="assets/headwaters-river.jpg"
+      alt="A winding river flowing through a mountain landscape"
+    >
+  </div>
 
 </section>
 
