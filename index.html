@@ -261,6 +261,21 @@
 
       .expertise { padding: 55px 0; }
     }
+    a.skill {
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.2s ease;
+}
+
+a.skill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+a.skill:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
   </style>
 </head>
 
@@ -344,7 +359,7 @@
   <h2>Expertise</h2>
 
   <div class="skills">
-    <span class="skill">Learning strategy</span>
+    <a class="skill" href="/portfolio/expertise/learning-strategy.html">   Learning strategy </a>
     <span class="skill">Assessment</span>
     <span class="skill">Scenario design</span>
     <span class="skill">Accessibility</span>
