@@ -125,11 +125,18 @@
     }
 
     .article-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 30px;
-    }
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.article-card .read-button {
+  margin-top: auto;
+}
 
     .article-meta {
       color: var(--muted);
@@ -253,14 +260,40 @@
           Recent Articles
         </h2>
 
+        
         <div class="article-grid">
 
-          <!-- ARTICLE 1 -->
+          <!-- DECEMBER 4, 2026 -->
 
           <article class="article-card">
 
             <p class="article-meta">
-              <time datetime="2026-11-28">
+              <time datetime="2026-12-04">
+                December 4, 2026
+              </time>
+              · Learning Strategy
+            </p>
+
+            <h3>I Found a New Tool. Now I Need a Problem.</h3>
+
+            <p class="article-summary">
+              It's a little ironic that a project I started because I wanted to experiment with an authoring tool has brought me right back to the fundamentals of instructional design.
+            </p>
+
+            <a class="read-button"
+               href="i-found-a-new-tool.html"
+               aria-label="Read I Found a New Tool. Now I Need a Problem.">
+              Read article
+            </a>
+
+          </article>
+
+          <!-- NOVEMBER 29, 2026 -->
+
+          <article class="article-card">
+
+            <p class="article-meta">
+              <time datetime="2026-11-29">
                 November 29, 2026
               </time>
               · Professional Development
@@ -286,7 +319,8 @@
 
           </article>
 
-          <!-- ADD FUTURE ARTICLES HERE -->
+          <!-- ADD FUTURE ARTICLES ABOVE EXISTING ARTICLES -->
+
 
         </div>
 
