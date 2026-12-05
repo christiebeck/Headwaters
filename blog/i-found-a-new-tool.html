@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>I Found a New Tool. Now I Need a Problem. | Headwaters</title>
+
+<meta name="description" content="It's a little ironic that a project I started because I wanted to experiment with an authoring tool has brought me right back to the fundamentals of instructional design.">
+
+<style>
+:root {
+    --background: #ffffff;
+    --text: #202b36;
+    --muted: #526171;
+    --accent: #356f91;
+    --light: #f1f5f8;
+    --border: #dce5eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+header {
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    min-height: 86px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.brand {
+    font-size: 1.55rem;
+    font-weight: 750;
+    letter-spacing: -0.06em;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--muted);
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="true"] {
+    color: var(--accent);
+}
+
+.article-container {
+    width: min(780px, 90%);
+    margin: 0 auto;
+    padding: 55px 0 75px;
+}
+
+.back-link {
+    color: var(--accent);
+    font-size: 0.9rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    letter-spacing: -0.045em;
+    line-height: 1.1;
+    margin: 0 0 16px;
+}
+
+.article-meta {
+    font-size: 0.9rem;
+    color: var(--muted);
+    padding-bottom: 28px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid var(--border);
+}
+
+.article-body {
+    font-size: 1.08rem;
+    line-height: 1.85;
+}
+
+.article-body p {
+    margin: 0 0 24px;
+}
+
+.article-body h2 {
+    font-size: 1.65rem;
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+    margin: 42px 0 20px;
+}
+
+.article-body a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+}
+
+.article-body ol,
+.article-body ul {
+    padding-left: 28px;
+    margin: 0 0 28px;
+}
+
+.article-body li {
+    padding-left: 4px;
+    margin-bottom: 12px;
+}
+
+.article-body li:last-child {
+    margin-bottom: 0;
+}
+
+.article-end {
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+    padding-top: 28px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 20px 0;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .article-container {
+        padding-top: 32px;
+    }
+
+    .article-body {
+        font-size: 1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="container" aria-label="Main navigation">
+        <a class="brand" href="/">headwaters.</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/resume.html">Resume</a>
+            <a href="/portfolio.html">Portfolio</a>
+            <a href="/blog/" aria-current="true">Blog</a>
+        </div>
+    </nav>
+</header>
+
+<main class="article-container">
+
+    <a class="back-link" href="/blog/">
+        &larr; Back to Blog
+    </a>
+
+    <article>
+
+        <div class="eyebrow">Learning Strategy</div>
+
+        <h1>I Found a New Tool. Now I Need a Problem.</h1>
+
+        <div class="article-meta">
+            By Christie Beck &middot;
+            <time datetime="2026-12-04">December 4, 2026</time>
+        </div>
+
+        <div class="article-body">
+
+            <p>One of my favorite things to do is experiment with new technology. Recently, I came across a new eLearning authoring tool called ScormStack, and I wanted to see what I could do with it. (If you haven’t seen it, check it out. It reminds me a lot of what Rise was a few years ago.) But rather than creating something just for the sake of creating it, I wanted to work on a project that could actually be useful to someone.</p>
+
+            <p>So I reached out to a friend of mine who owns a yoga and massage studio and asked him a simple question: What's a business problem you have that you think you could solve with training?</p>
+
+            <h2>Finding a problem to solve</h2>
+
+            <p>He identified two potential opportunities. The first involved the software the studio uses to manage client accounts, memberships, and transactions. The second involved the process of turning over the yoga studio between classes.</p>
+
+            <p>The studio turnover process caught my attention first. On the surface, it sounded pretty straightforward: clean the lobby, mop the studio floor, adjust the temperature and lighting, manage the fans and incense, and prepare the space for the next class.</p>
+
+            <p>But there's also a timing component to all of this. Front desk employees have a limited window of time to complete these tasks while also managing client needs between classes. Sometimes classes run several minutes over. Sometimes there's a guest at the front desk who needs assistance. Employees need to recognize when they should ask an instructor for help and make decisions that allow them to get everything done without negatively impacting the guest experience.</p>
+
+            <p>I immediately started thinking about the possibilities.</p>
+
+            <h2>My initial design</h2>
+
+            <p>I envisioned a learning experience that would go beyond simply teaching employees the steps of the turnover process.</p>
+
+            <p>My initial plan consisted of five components:</p>
+
+            <ol>
+                <li><strong>Direct instruction:</strong> Show the tasks, how to complete them correctly, and the expectations around timing.</li>
+                <li><strong>Knowledge assessment:</strong> Give employees an opportunity to recall and reinforce what they've learned.</li>
+                <li><strong>Scenario practice:</strong> Allow employees to navigate situations where conditions aren't ideal in a low-stakes environment.</li>
+                <li><strong>Decision-making assessment:</strong> Evaluate employees’ ability to apply their knowledge and exercise judgment.</li>
+                <li><strong>Workplace performance challenge:</strong> Extend the learning into the workplace through performance tracking, personal challenges, and perhaps a little friendly competition.</li>
+            </ol>
+
+            <p>I liked step 5 the best because I thought it’d be fun to introduce some game elements there. Completing an eLearning course doesn't necessarily mean someone can perform a task effectively in the workplace. I wanted to explore how I could connect the learning experience to actual employee performance through friendly competition.</p>
+
+            <p>I was eager to build something, so I immediately started experimenting with content in ScormStack. But I just couldn’t quite connect the information I had gathered with a way to present the content that would follow steps 1–5.</p>
+
+            <h2>Getting a little lost</h2>
+
+            <p>That evening, I spoke with one of the front desk employees. She showed me the studio's existing task lists and walked me through some of the responsibilities employees manage during and between classes. I expected this conversation to give me the information I needed to move forward with development. Instead, I found myself more confused.</p>
+
+            <p>There were tasks to complete before classes, during classes, between classes, and throughout a shift. There were cleaning responsibilities, client responsibilities, and different things to consider depending on what was happening in the studio.</p>
+
+            <p>I had more information than I started with, but I wasn't really any closer to understanding what I needed to teach. And as I continued working in ScormStack, I kept getting stuck. I realized I hadn't clearly defined the problem I was trying to solve. I knew what employees were supposed to do. But I didn't know which tasks they were struggling to complete, or why.</p>
+
+            <h2>Another stakeholder perspective</h2>
+
+            <p>My next idea was to reach out to the studio manager, who oversees much of the studio's day-to-day operations. She will likely serve as my main subject matter expert for this project anyway, so why not be proactive?</p>
+
+            <p>Her response helped me see several of the challenges differently.</p>
+
+            <p>For example, she explained that the difficulties with the software weren't necessarily related to the software itself. It was more about how they were using it at the studio. The studio offers clients a great deal of flexibility with their massage memberships. Clients can accumulate credits, combine them for longer massages, share them with others, or see therapists at different pricing tiers.</p>
+
+            <p>That flexibility creates a significant number of variables for employees to consider when processing a transaction. Mistakes can result in clients being overcharged or charged incorrectly. She estimated that it currently takes employees about three to four months to become fully comfortable with these responsibilities. They’d like the process to be quicker.</p>
+
+            <p>She also shared an example of how she manages competing priorities during studio turnover. If a class has just ended and several clients want to purchase drinks, she might record their names and purchases on some scratch paper, complete the time-sensitive studio preparation, and then return to process the transactions afterward.</p>
+
+            <p>It's a relatively simple decision, but it's also the kind of decision an experienced employee makes almost instinctively. They’d like to encourage newer (or younger) employees to feel empowered to develop that same judgment.</p>
+
+            <p>The manager also mentioned that employees sometimes struggle to use their remaining time productively once they've completed all their assigned tasks on the list. And while employee check-ins do happen, the demands of running the studio make it difficult to maintain a consistent process for feedback and coaching.</p>
+
+            <h2>Different problems require different solutions</h2>
+
+            <p>What I found interesting about her response was that these challenges, although they all relate to front desk employee performance, require very different skills.</p>
+
+            <p>Teaching someone how to apply membership rules and process a transaction is something I can easily wrap my head around. There are variables, rules, and decisions that can be identified, organized, and practiced. (I also wonder whether some additional guardrails or performance support could help employees navigate those variables more effectively.)</p>
+
+            <p>Teaching someone to use their time wisely, recognize when they need help, prioritize competing responsibilities, or how to take initiative is a different challenge altogether.</p>
+
+            <p>Many of the studio's front desk employees are teenagers. And having spent years teaching teenagers myself, I started thinking about how these kinds of skills develop through experience, practice, feedback, and reinforcement. These aren't necessarily skills that develop quickly.</p>
+
+            <p>Could I work with the studio's leadership to create a game that challenges employees to make decisions under time constraints? Could we introduce recurring workplace challenges? Could we create some kind of recognition system? One that rewards employees when they demonstrate initiative or successfully navigate a difficult situation?</p>
+
+            <p>I'm also curious about how clearly communicated expectations play a role in all of this. If employees are given a checklist and complete everything on it, do they know what they're expected to do next? Is there a clear understanding of what tasks to prioritize when there is a limited amount of time?</p>
+
+            <p>There are a lot of possibilities here, and not all of them involve creating an eLearning course. I’m excited to explore all of them.</p>
+
+            <h2>Where I go from here</h2>
+
+            <p>The studio manager scheduled a meeting next week and when we get together, I want to focus the conversation on a few things:</p>
+
+            <ul>
+                <li>Which of these performance challenges has <strong>the greatest impact on the business</strong>?</li>
+                <li>What does <strong>successful employee performance</strong> actually look like?</li>
+                <li>Where are employees currently falling short, and why?</li>
+                <li>What <strong>existing resources and processes</strong> are already supporting employees?</li>
+                <li>How will we know if whatever we create is making a difference?</li>
+            </ul>
+
+            <p>I still want to experiment with ScormStack. I still like my original idea of combining instruction, scenario practice, assessment, and workplace performance challenges. But I'm not ready to commit to that solution until I have a better understanding of the problem.</p>
+
+            <p>It's a little ironic that a project I started because I wanted to experiment with an authoring tool has brought me right back to the fundamentals of instructional design. It just goes to show that finding the root cause and working out whether or not it’s a training problem is really the foundation of any learning experience project.</p>
+
+            <p>I plan on documenting the process here in my blog as it unfolds. I want to have a record of the conversations, the design decisions, the experiments, the things that work, and probably a few things that don't.</p>
+
+            <p>At this point, I don't know exactly what I'll end up creating. And I'm looking forward to finding out!</p>
+
+        </div>
+
+    </article>
+
+    <div class="article-end">
+        <a class="back-link" href="/blog/">
+            &larr; Back to Blog
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <div class="container">
+        &copy; 2026 Headwaters &middot; Christie Beck
+    </div>
+</footer>
+
+</body>
+</html>
