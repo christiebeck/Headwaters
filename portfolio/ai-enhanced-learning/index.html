@@ -1,318 +1,340 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
    AI-Enhanced Learning Design | Headwaters
   </title>
-  <meta content="Christie Beck’s human-led approach to AI-enhanced instructional design." name="description"/>
-  <style>
+<meta content="Christie Beck’s human-led approach to AI-enhanced instructional design." name="description"/>
+<style>
    :root{--text:#202b36;--muted:#526171;--accent:#356f91;--light:#f1f5f8;--border:#dce5eb;--deep:#102c39;--water:#a4d5da}*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Arial,sans-serif;color:var(--text);line-height:1.65}a{color:var(--accent)}a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.container{width:min(1120px,90%);margin:auto}header,footer{border-bottom:1px solid var(--border)}.nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.55rem;font-weight:750;letter-spacing:-.06em;color:var(--text);text-decoration:none}nav{display:flex;gap:28px;flex-wrap:wrap}nav a{font-size:.9rem;color:var(--muted);text-decoration:none}nav a:hover{text-decoration:underline}.hero{background:var(--deep);color:white;padding:55px 0 0;overflow:hidden}.hero p{max-width:780px;color:#d4e4e9}.eyebrow{color:var(--water)!important;text-transform:uppercase;letter-spacing:.15em;font-size:.78rem;font-weight:700}h1{font-size:clamp(2.5rem,4vw,3.5rem);letter-spacing:-.045em;line-height:1.1;margin:0 0 20px}h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.035em;line-height:1.25}h3{line-height:1.3}main>.container{padding:36px 0 60px}.intro{max-width:850px}.panel{background:var(--light);border-radius:12px;padding:24px;margin:24px 0}.metrics,.gallery,.related{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.metrics strong{display:block;color:var(--accent);font-size:1.4rem}.skills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.skill{background:white;border:1px solid var(--border);border-radius:999px;padding:7px 13px;font-size:.82rem;font-weight:500;line-height:1.4;color:var(--text);text-decoration:none}.skill:hover{border-color:var(--accent);color:var(--accent)}details{border:1px solid var(--border);border-radius:12px;margin:16px 0;scroll-margin-top:20px}summary{cursor:pointer;font-weight:650;font-size:1.15rem;padding:20px}summary:hover{color:var(--accent)}.content{padding:0 24px 24px;max-width:1000px}.content details summary{font-size:1rem}.thinking{border-left:4px solid var(--accent);background:var(--light);padding:16px 20px;margin:20px 0}.thinking p:last-child{margin-bottom:0}figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:8px;border:1px solid var(--border)}figcaption{font-size:.85rem;color:var(--muted)}.related a{background:#153744;color:white;padding:24px;border-radius:12px;text-decoration:none}.related a:hover{text-decoration:underline}.related small{display:block;color:var(--water)}footer{border-top:1px solid var(--border);padding:36px 0;color:var(--muted);font-size:.9rem}.notice{font-size:.85rem;color:var(--muted)}@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:20px 0;gap:12px}nav{gap:20px}.gallery,.related,.metrics{grid-template-columns:1fr}.content{padding:0 16px 16px}}
 figure a{display:block}figure img{display:block}figure h4{margin:0 0 8px;color:var(--accent)}.gallery{align-items:start;margin:20px 0}.gallery figcaption{margin-top:8px}
 html{scroll-behavior:smooth}.editorial-hero{padding:38px 0 36px;background:white;border-bottom:1px solid var(--border)}.editorial-hero .back{display:inline-block;font-size:.9rem;margin-bottom:30px;text-decoration:none}.editorial-hero .eyebrow{color:var(--accent)!important}.editorial-hero h1{margin-bottom:24px}.editorial-hero p:not(.eyebrow){max-width:850px;border-left:3px solid var(--accent);padding-left:22px;font-size:1.2rem;line-height:1.65;color:var(--muted)}.editorial-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:48px;align-items:start;padding:48px 0 65px!important}.toc{position:sticky;top:24px;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--border);padding-right:20px}.toc-label{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:700;color:var(--muted);margin:0 0 8px}.toc a{color:var(--accent);line-height:1.5}.article{min-width:0}.article>h2:first-child{margin-top:0}.chapter{border-top:1px solid var(--border);padding-top:28px;margin-top:40px;scroll-margin-top:24px}.chapter>h2{color:var(--accent);font-size:1.8rem;margin-top:0}.chapter h3{margin-top:28px}.comparison{border-top:1px solid var(--border);margin-top:32px;padding-top:8px}.comparison .gallery{background:var(--light);padding:16px;border-radius:8px}.article .related a{background:var(--light);color:var(--text);border:1px solid var(--border)}.article .related small{color:var(--accent)}.article .panel h3{margin-top:0}.article .metrics strong{font-size:1.15rem}.article details .content{padding:0 20px 20px}.article .notice{margin-top:32px}@media(max-width:760px){.editorial-layout{grid-template-columns:1fr;gap:28px;padding-top:28px!important}.toc{position:static;border-right:0;border-bottom:1px solid var(--border);padding:0 0 20px}.editorial-hero p:not(.eyebrow){font-size:1.05rem}.chapter>h2{font-size:1.5rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.category-card{display:block;border:1px solid var(--border);border-radius:12px;padding:22px;background:var(--light);text-decoration:none;color:var(--text)}.category-card:hover{border-color:var(--accent)}.category-card strong{display:block;color:var(--accent);font-size:1.15rem;margin:8px 0}.category-card small{color:var(--muted)}.category-card p{margin:8px 0 0}.skip{position:absolute;left:12px;top:-100px;background:white;padding:12px;z-index:10}.skip:focus{top:12px}#approach{scroll-margin-top:24px}.workflow li{padding:6px 0}@media(max-width:760px){.category-grid{grid-template-columns:1fr}}
-  </style>
- </head>
- <body>
-  <a class="skip" href="#main">
+  video,iframe{display:block;width:100%;border:1px solid var(--border);border-radius:8px;background:white}video{height:auto}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--border)}th{background:var(--light)}.gallery img{object-fit:contain}details .gallery{margin-bottom:0}</style>
+</head>
+<body>
+<a class="skip" href="#main">
    Skip to main content
   </a>
-  <header>
-   <div class="container nav">
-    <a class="brand" href="/">
+<header>
+<div class="container nav">
+<a class="brand" href="/">
      headwaters.
     </a>
-    <nav aria-label="Main navigation">
-     <a href="/">
+<nav aria-label="Main navigation">
+<a href="/">
       Home
      </a>
-     <a href="/resume.html">
+<a href="/resume.html">
       Resume
      </a>
-     <a href="/portfolio/">
+<a href="/portfolio/">
       Portfolio
      </a>
-     <a href="/blog/">
+<a href="/blog/">
       Blog
      </a>
-    </nav>
-   </div>
-  </header>
-  <main id="main">
-   <section class="editorial-hero">
-    <div class="container">
-     <a class="back" href="/portfolio/">
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="editorial-hero">
+<div class="container">
+<a class="back" href="/portfolio/">
       ← Back to portfolio
      </a>
-     <p class="eyebrow">
+<p class="eyebrow">
       Expertise / AI-enhanced learning
      </p>
-     <h1>
+<h1>
       AI-Enhanced Learning Design
      </h1>
-     <p>
+<p>
       AI is my most valuable thought partner and productivity accelerator. I use AI to expand possibilities, accelerate early drafts, and reduce repetitive work—but the learning strategy, performance goal, and final decisions remain human-led.
      </p>
-    </div>
-   </section>
-   <div class="container editorial-layout">
-    <nav aria-label="On this page" class="toc">
-     <p class="toc-label">
+</div>
+</section>
+<div class="container editorial-layout">
+<nav aria-label="On this page" class="toc">
+<p class="toc-label">
       On this page
      </p>
-     <a href="#approach">
+<a href="#approach">
       My approach
      </a>
-     <a href="#design">
+<a href="#design">
       AI-assisted design &amp; development
      </a>
-     <a href="#visuals">
+<a href="#visuals">
       Visual storytelling
      </a>
-     <a href="#coding">
+<a href="#coding">
       AI-assisted coding
      </a>
-     <a href="#efficiency">
+<a href="#efficiency">
       Development efficiency &amp; scale
      </a>
-     <a href="#responsible">
+<a href="#responsible">
       Responsible AI
      </a>
-    </nav>
-    <article class="article">
-     <h2 id="approach">
+</nav>
+<article class="article">
+<h2 id="approach">
       My approach
      </h2>
-     <p>
+<p>
       I believe that the most effective use of AI combines automation with human expertise. For most projects, I begin with the performance need, then use AI where it adds meaningful value. I review every output for accuracy, relevance, rigor, tone, accessibility, and audience fit.
      </p>
-     <div class="panel">
-      <h3>
+<div class="panel">
+<h3>
        Tools I use regularly
       </h3>
-      <div class="skills">
-       <span class="skill">
+<div class="skills">
+<span class="skill">
         ChatGPT
        </span>
-       <span class="skill">
+<span class="skill">
         Microsoft Copilot
        </span>
-       <span class="skill">
+<span class="skill">
         Notion AI
        </span>
-       <span class="skill">
+<span class="skill">
         Vyond AI
        </span>
-       <span class="skill">
+<span class="skill">
         Articulate Rise AI
        </span>
-      </div>
-     </div>
-     <h2>
+</div>
+</div>
+<h2>
       Explore how I use AI
      </h2>
-     <div class="category-grid">
-      <a class="category-card" href="#design">
-       <small>
+<div class="category-grid">
+<a class="category-card" href="#design">
+<small>
         01 / DESIGN
        </small>
-       <strong>
+<strong>
         AI-Assisted Design &amp; Development
        </strong>
-       <p>
+<p>
         Turn complex information into meaningful practice and stronger assessments.
        </p>
-      </a>
-      <a class="category-card" href="#visuals">
-       <small>
+</a>
+<a class="category-card" href="#visuals">
+<small>
         02 / VISUALS
        </small>
-       <strong>
+<strong>
         Visual Storytelling
        </strong>
-       <p>
+<p>
         Create purpose-built imagery and cohesive learning narratives.
        </p>
-      </a>
-      <a class="category-card" href="#coding">
-       <small>
+</a>
+<a class="category-card" href="#coding">
+<small>
         03 / DEVELOPMENT
        </small>
-       <strong>
+<strong>
         AI-Assisted Coding
        </strong>
-       <p>
+<p>
         Build learning experiences beyond standard authoring-tool blocks.
        </p>
-      </a>
-      <a class="category-card" href="#efficiency">
-       <small>
+</a>
+<a class="category-card" href="#efficiency">
+<small>
         04 / WORKFLOW
        </small>
-       <strong>
+<strong>
         Development Efficiency &amp; Scale
        </strong>
-       <p>
+<p>
         Reduce repetitive work and support multilingual production.
        </p>
-      </a>
-     </div>
-     <section class="chapter" id="design">
-      <h2>
-       01. AI-Assisted Design &amp; Development
-      </h2>
-      <aside class="thinking">
-       <strong>
-        AI helps me brainstorm ideas; instructional judgment determines what ultimately makes the cut.
-       </strong>
-      </aside>
-      <p>
-       I use AI to synthesize source material, explore instructional approaches, develop scenarios, and generate assessment options. I evaluate those options against the performance goal, workplace context, and approved source material.
-      </p>
-      <h3>
-       From messy information to usable learning
-      </h3>
-      <p>
-       For the 30-Day Late Time Training, I used AI to organize complex policy information and identify decision points. I shaped the instructional approach and reviewed the content for policy accuracy and realism, turning the source material into applied practice.
-      </p>
-      <h3>
-       Critiquing assessment quality
-      </h3>
-      <p>
-       When reviewing privacy and security pretests, I used AI to examine weak distractors, unintended answer cues, repeated concepts, and whether questions measured application rather than recognition. The value came from the critique process, not automatically accepting proposed revisions.
-      </p>
-     </section>
-     <section class="chapter" id="visuals">
-      <h2>
+</a>
+</div>
+<section class="chapter" id="design">
+<h2>01. AI-Assisted Design &amp; Development</h2>
+<aside class="thinking"><strong>AI helps me brainstorm ideas; instructional judgment determines what ultimately makes the cut.</strong></aside>
+<p>I use AI to synthesize source material, explore instructional approaches, develop scenarios, and generate assessment options. I evaluate those options against the performance goal, workplace context, and approved source material.</p>
+<div class="panel">
+<p class="toc-label">Featured case study</p>
+<h3>From messy information to usable learning</h3>
+<p><strong>30-Day Late Time Training</strong></p>
+<h4>The challenge</h4>
+<p>The late-time exception process involved multiple exception categories, eligibility and authorization issues, and nuanced reasons a request might or might not qualify. Information was distributed across policies, SME notes, screenshots, and existing training.</p>
+<h4>How I used AI</h4>
+<p>I used ChatGPT to summarize, organize, compare, and identify patterns across the source material. One complex transition case became a sequential scenario showing what happened over time, where communication broke down, and why the request was denied.</p>
+<h4>My role and judgment</h4>
+<p>I determined what was relevant to the learning goal, shaped the instructional approach, and reviewed the content for policy accuracy and realism.</p>
+<h4>The resulting learning experience</h4>
+<div class="category-grid">
+<div class="category-card"><strong>Sequential scenario</strong><p>Follow events over time and identify where communication broke down.</p></div>
+<div class="category-card"><strong>Classification practice</strong><p>Distinguish situations that qualify for an exception from those that do not.</p></div>
+<div class="category-card"><strong>Email-response practice</strong><p>Select accurate guidance and respond to follow-up questions.</p></div>
+<div class="category-card"><strong>Exception-review spinner</strong><p>Revisit exception categories through realistic examples.</p></div>
+</div>
+<p>These activities moved the training beyond policy explanation toward interpreting evidence, applying rules, and communicating decisions.</p>
+<p><a href="https://info.consumerdirectcare.com/30-day-late-time-training-for-sfs">Explore the complete 30-Day Late Time Training for Service Facilitators</a></p>
+<h4>Watch the sequential scenario</h4><video aria-label="30-day sequential transition scenario" controls="" preload="metadata" src="/portfolio/assets/ai-enhanced-learning/videos/transition-scenario.mp4"></video><p class="notice">This example illustrates how a complex case can be organized into a sequence of events for learners to analyze.</p></div>
+<h3>Strengthening assessments and scenarios</h3>
+<p>I often ask AI for more question variations, distractors, feedback, and scenario ideas than I need. This gives me options to evaluate rather than encouraging me to accept the first draft.</p>
+<details open=""><summary>Privacy and security pretests</summary><div class="content">
+<p>I brought existing questions to AI and asked: <strong>Is this actually rigorous enough to be a pretest?</strong></p>
+<p>We examined whether distractors were too easy to eliminate, wording cued the answer, concepts were repeated, and questions measured application rather than recognition.</p>
+<p>When suggested alternatives were not plausible, I continued challenging the output and refining individual questions.</p>
+</div></details>
+<details><summary>Making distractors realistic</summary><div class="content">
+<p>When reviewing privacy quiz distractors, I evaluated AI suggestions against the actual workplace context. Two examples of feedback I gave AI:</p>
+<blockquote class="thinking">“Answer B is not something anyone would do at my company.”</blockquote>
+<blockquote class="thinking">“They kind of all could be right.”</blockquote>
+<p>These observations reflect the contextual judgment needed to recognize unrealistic choices and ambiguity that can undermine assessment validity.</p>
+</div></details>
+<aside class="thinking"><strong>The goal is not faster question production.</strong><p>The goal is stronger practice that helps learners make the decisions they will face at work.</p></aside>
+<h3>AI as a critical reviewer</h3>
+<p>While developing annual anti-harassment training, I used AI to review the consistency of the Workplace Explorer theme before sending the course to the SME. AI identified shifts between the investigation concept and a standard compliance course. I refined the draft and requested another review.</p>
+<div class="gallery">
+<div class="panel"><h4>AI review</h4><p>Identified inconsistencies in the theme and opportunities to strengthen continuity.</p></div>
+<div class="panel"><h4>SME review</h4><p>Identified a different concern: employees should recognize and report issues, not conduct investigations.</p></div>
+</div>
+<p>Both reviews contributed to the design, but they served different purposes. AI provided another perspective; the SME helped validate the message and workplace responsibilities.</p>
+</section>
+<section class="chapter" id="visuals">
+<h2>
        02. Visual Storytelling
       </h2>
-      <aside class="thinking">
-       <strong>
+<aside class="thinking">
+<strong>
         Start with what the visual needs to communicate.
        </strong>
-      </aside>
-      <p>
+</aside>
+<p>
        Rather than adapting a learning idea to available stock images, I use AI to create visuals for a specific situation, audience, or purpose. I refine imagery to maintain character continuity, represent people and environments appropriately, and communicate the intended learning point.
       </p>
-      <h3>
+<h3>
        Prompting in practice
       </h3>
-      <p>
+<p>
        I establish the scene, review the output, and use focused follow-ups to refine details such as expressions, character roles, and spatial relationships without unnecessarily rebuilding the entire composition.
       </p>
-     </section>
-     <section class="chapter" id="coding">
-      <h2>
+<h4>Refining a two-panel workplace scenario</h4><div class="gallery"><figure><a href="/portfolio/assets/ai-enhanced-learning/images/prompt-comic-01.png" rel="noopener" target="_blank"><img alt="Initial two-panel workplace scenario" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/prompt-comic-01.png"/></a><figcaption>Initial direction: establish the scenario and composition.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/prompt-comic-02.png" rel="noopener" target="_blank"><img alt="Revised two-panel workplace scenario" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/prompt-comic-02.png"/></a><figcaption>Focused follow-up: correct the manager’s gender while retaining the composition.</figcaption></figure></div><h4>Developing a complex group scene</h4><div class="gallery"><figure><a href="/portfolio/assets/ai-enhanced-learning/images/prompt-group-01.png" rel="noopener" target="_blank"><img alt="Initial group scene" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/prompt-group-01.png"/></a><figcaption>Establish the scene and widescreen composition.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/prompt-group-02.png" rel="noopener" target="_blank"><img alt="Group scene with revised interactions" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/prompt-group-02.png"/></a><figcaption>Refine expressions and interactions.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/prompt-group-03.png" rel="noopener" target="_blank"><img alt="Group scene with additional character" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/prompt-group-03.png"/></a><figcaption>Add the missing character.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/prompt-group-04.png" rel="noopener" target="_blank"><img alt="Revised group scene" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/prompt-group-04.png"/></a><figcaption>Correct spatial relationships.</figcaption></figure></div><h3>Character continuity</h3><p>Consistent characters help learners recognize people across scenarios rather than treating each image as a disconnected illustration.</p><div class="gallery"><figure><a href="/portfolio/assets/ai-enhanced-learning/images/character-continuity-01.png" rel="noopener" target="_blank"><img alt="Character continuity example, first scene" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/character-continuity-01.png"/></a><figcaption>First scene.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/character-continuity-02.png" rel="noopener" target="_blank"><img alt="Character continuity example, second scene" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/character-continuity-02.png"/></a><figcaption>Same character in a different scene.</figcaption></figure></div><details><summary>Piper and Wanda</summary><div class="content"><p>A family caregiving relationship shown across everyday activities.</p><div class="gallery"><figure><a href="/portfolio/assets/ai-enhanced-learning/images/piper-wanda-banner.png" rel="noopener" target="_blank"><img alt="Piper and Wanda together" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/piper-wanda-banner.png"/></a><figcaption>Piper and Wanda together.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/piper-caregiving.png" rel="noopener" target="_blank"><img alt="Piper providing care to Wanda" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/piper-caregiving.png"/></a><figcaption>Piper providing care to Wanda.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/piper-wanda-walk.png" rel="noopener" target="_blank"><img alt="Piper pushing Wanda’s wheelchair on a walk" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/piper-wanda-walk.png"/></a><figcaption>Piper pushing Wanda’s wheelchair on a walk.</figcaption></figure></div></div></details><details><summary>James and Marcus</summary><div class="content"><p>A person receiving support and his brother, who helps manage his care.</p><div class="gallery"><figure><a href="/portfolio/assets/ai-enhanced-learning/images/james-marcus-banner.png" rel="noopener" target="_blank"><img alt="James and Marcus together" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/james-marcus-banner.png"/></a><figcaption>James and Marcus together.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/james-marcus-living-room.png" rel="noopener" target="_blank"><img alt="James and Marcus talking in the living room" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/james-marcus-living-room.png"/></a><figcaption>James and Marcus talking in the living room.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/marcus-paperwork.png" rel="noopener" target="_blank"><img alt="Marcus reviewing paperwork" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/marcus-paperwork.png"/></a><figcaption>Marcus reviewing paperwork.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/marcus-computer.png" rel="noopener" target="_blank"><img alt="Marcus working at his computer" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/marcus-computer.png"/></a><figcaption>Marcus working at his computer.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/marcus-phone.png" rel="noopener" target="_blank"><img alt="Marcus talking on the phone" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/marcus-phone.png"/></a><figcaption>Marcus talking on the phone.</figcaption></figure></div></div></details><details><summary>Sofia and Elena</summary><div class="content"><p>Everyday activities and a caregiver interview provide context for a family support relationship.</p><div class="gallery"><figure><a href="/portfolio/assets/ai-enhanced-learning/images/sofia-elena-banner.png" rel="noopener" target="_blank"><img alt="Sofia and Elena together" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/sofia-elena-banner.png"/></a><figcaption>Sofia and Elena together.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/sofia-kitchen.png" rel="noopener" target="_blank"><img alt="Sofia washing dishes" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/sofia-kitchen.png"/></a><figcaption>Sofia washing dishes.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/sofia-shopping.png" rel="noopener" target="_blank"><img alt="Sofia and Elena shopping for groceries" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/sofia-shopping.png"/></a><figcaption>Sofia and Elena shopping for groceries.</figcaption></figure><figure><a href="/portfolio/assets/ai-enhanced-learning/images/sofia-interview.png" rel="noopener" target="_blank"><img alt="Sofia and Elena interviewing a potential caregiver" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/images/sofia-interview.png"/></a><figcaption>Sofia and Elena interviewing a potential caregiver.</figcaption></figure></div></div></details><p class="notice">Select an image to view it at full size. These AI-generated examples illustrate fictional learning personas.</p></section>
+<section class="chapter" id="coding">
+<h2>
        03. AI-Assisted Coding
       </h2>
-      <aside class="thinking">
-       <strong>
+<aside class="thinking">
+<strong>
         The limitations of an authoring tool don't have to become the limitations of the learning experience.
        </strong>
-      </aside>
-      <p>
+</aside>
+<p>
        I define the instructional purpose, learner actions, scenarios, response options, and feedback. AI helps generate and troubleshoot code, while I test and refine the experience until it works as intended.
       </p>
-      <p>
+<p>
        Examples include personalized completion certificates, email-response simulations, classification exercises, and interactive reviews.
       </p>
-     </section>
-     <section class="chapter" id="efficiency">
-      <h2>
+<h3>Try the interactive examples</h3><details><summary>Personalized certificate generator</summary><div class="content"><p>This demonstration uses a custom name-entry form and a downloadable PDF certificate. The Headwaters certificate is a demonstration only, not a training credential.</p><iframe height="430" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/demos/certificate/index.html" title="Demo certificate generator"></iframe><p><a href="/portfolio/assets/ai-enhanced-learning/demos/certificate/index.html" rel="noopener" target="_blank">Open certificate generator in a new tab</a></p></div></details><details><summary>Memory matching game</summary><div class="content"><p>A custom-coded interaction demonstrating how game mechanics can support review and practice.</p><iframe height="720" loading="lazy" src="/portfolio/assets/ai-enhanced-learning/demos/ai-memory-match.html" title="Memory matching game"></iframe><p><a href="/portfolio/assets/ai-enhanced-learning/demos/ai-memory-match.html" rel="noopener" target="_blank">Open memory game in a new tab</a></p></div></details><p>My responsibilities include defining the learning goal, reviewing code behavior, testing feedback and navigation, and evaluating usability and accessibility.</p></section>
+<section class="chapter" id="efficiency">
+<h2>
        04. Development Efficiency &amp; Scale
       </h2>
-      <aside class="thinking">
-       <strong>
+<aside class="thinking">
+<strong>
         Some tasks require my expertise. Others simply take up my time.
        </strong>
-       <p>
+<p>
         Does this require my judgment—or does it just require my time?
        </p>
-      </aside>
-      <p>
+</aside>
+<p>
        I use AI to reduce repetitive work such as extracting, organizing, reformatting, proofreading, and transforming information. I also use AI-assisted translation, narration, and caption production to support multilingual and multimedia development.
       </p>
-      <h3>
+<h3>
        Maintaining quality at scale
       </h3>
-      <p>
+<p>
        Initial output is only a starting point. I coordinate validation and review terminology, meaning, pronunciation, pacing, layout, and accessibility before release.
       </p>
-     </section>
-     <section class="chapter" id="responsible">
-      <h2>
+<h3>Where AI helps and where judgment matters</h3><div class="table-wrap"><table><thead><tr><th scope="col">AI-assisted work</th><th scope="col">My responsibility</th></tr></thead><tbody><tr><td>Meeting synthesis</td><td>Verify decisions, prioritize and follow through.</td></tr><tr><td>Plain-language drafts</td><td>Preserve meaning, accuracy and audience fit.</td></tr><tr><td>Extracting text from screenshots</td><td>Verify and interpret the information.</td></tr><tr><td>Formatting and proofreading</td><td>Choose structure, apply standards and approve.</td></tr><tr><td>Translation and narration drafts</td><td>Coordinate validation, correct terminology and review media.</td></tr></tbody></table></div><div class="panel"><h3>Case study: Arizona continuing education</h3><p>Developing 45 continuing education courses across two pathways in English and Spanish required a repeatable production process. AI-assisted translation supported initial drafts while human review and production adjustments remained essential to quality.</p><p><strong>Localization workflow:</strong> Approved English source → AI first pass → human validation → production adjustments → final quality assurance.</p><p>Review includes terminology, cultural clarity, pronunciation, pacing, text expansion, captions and accessibility.</p></div><aside class="thinking">The goal isn’t to automate your job. It’s to spend less of your time on the parts of your job that don’t need you.</aside></section>
+<section class="chapter" id="responsible">
+<h2>
        Responsible AI &amp; Quality Control
       </h2>
-      <aside class="thinking">
-       <strong>
+<aside class="thinking">
+<strong>
         I will not publish raw AI output.
        </strong>
-       <p>
+<p>
         My review process protects instructional quality while capturing the speed and creative benefits of AI.
        </p>
-      </aside>
-      <h3>
+</aside>
+<h3>
        My human-led workflow
       </h3>
-      <ol class="workflow">
-       <li>
-        <strong>
+<ol class="workflow">
+<li>
+<strong>
          Define the need:
         </strong>
         Identify the performance goal, audience, constraints, and approved source material.
        </li>
-       <li>
-        <strong>
+<li>
+<strong>
          Direct the tool:
         </strong>
         Provide focused context and explore options when useful.
        </li>
-       <li>
-        <strong>
+<li>
+<strong>
          Evaluate:
         </strong>
         Check accuracy, policy alignment, relevance, and cognitive rigor.
        </li>
-       <li>
-        <strong>
+<li>
+<strong>
          Refine:
         </strong>
         Edit for clarity, tone, inclusion, accessibility, and usability.
        </li>
-       <li>
-        <strong>
+<li>
+<strong>
          Test and validate:
         </strong>
         Test functionality and coordinate SME or language review as appropriate.
        </li>
-       <li>
-        <strong>
+<li>
+<strong>
          Approve and publish:
         </strong>
         Incorporate feedback and retain accountability for the final result.
        </li>
-      </ol>
-      <p>
+</ol>
+<p>
        My goal is not to use AI everywhere. It is to recognize where AI can improve the process or learner experience while preserving the judgment, empathy, accountability, and quality that effective learning design requires.
       </p>
-     </section>
-     <p>
-      <a href="/portfolio/">
+<p>I also protect sensitive and proprietary information and use approved tools and source materials when working with organizational content.</p></section>
+<p>
+<a href="/portfolio/">
        ← Back to portfolio
       </a>
-     </p>
-     <p class="notice">
+</p>
+<p class="notice">
       Portfolio examples may be recreated, abbreviated, or sanitized to protect confidential and proprietary information.
      </p>
-    </article>
-   </div>
-  </main>
-  <footer>
-   <div class="container">
+</article>
+</div>
+</main>
+<footer>
+<div class="container">
     © 2026 Headwaters · Christie Beck
    </div>
-  </footer>
- </body>
+</footer>
+</body>
 </html>
