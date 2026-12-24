@@ -2,14 +2,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thoughts, experiments, and reflections on instructional design, technology, and professional growth by Christie Beck.">
+  <meta name="description" content="Insights and reflections on instructional design, training, technology, and lessons learned through real-world projects by Christie Beck.">
   <title>Blog | Headwaters</title>
 
   <style>
     :root {
-      --background: #ffffff;
+      --background: #fff;
       --text: #202b36;
       --muted: #526171;
       --accent: #356f91;
@@ -34,10 +34,17 @@
 
     a { color: inherit; }
 
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 5px;
+    }
+
     .container {
       width: min(1120px, 90%);
-      margin: 0 auto;
+      margin: auto;
     }
+
+    /* Navigation */
 
     header {
       border-bottom: 1px solid var(--border);
@@ -54,156 +61,184 @@
     .brand {
       font-size: 1.55rem;
       font-weight: 750;
-      letter-spacing: -0.06em;
+      letter-spacing: -.06em;
       text-decoration: none;
     }
 
     nav {
       display: flex;
-      gap: 28px;
+      gap: 24px;
       flex-wrap: wrap;
     }
 
     nav a {
-      font-size: 0.9rem;
-      text-decoration: none;
+      font-size: .9rem;
       color: var(--muted);
+      text-decoration: none;
     }
 
-    nav a:hover,
-    nav a:focus-visible,
-    nav a[aria-current="page"] {
-      color: var(--accent);
+    nav a:hover {
       text-decoration: underline;
+    }
+
+    nav a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--accent);
+      text-underline-offset: 5px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -100px;
+      background: white;
+      padding: 12px;
+      z-index: 10;
+    }
+
+    .skip:focus {
+      top: 12px;
     }
 
     main {
       flex: 1;
+      display: flex;
+      flex-direction: column;
     }
 
-    .blog-intro {
-      padding: 60px 0 45px;
+    /* Page introduction */
+
+    .hero {
+      background: var(--text);
+      color: white;
+      padding: 48px 0;
     }
 
-    .eyebrow {
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      font-size: 0.78rem;
-      font-weight: 700;
-      margin: 0 0 16px;
+    h1, h2, h3 {
+      line-height: 1.18;
+      letter-spacing: -.035em;
     }
 
     h1 {
-      font-size: clamp(2.5rem, 4vw, 3.5rem);
-      letter-spacing: -0.045em;
-      line-height: 1.1;
-      margin: 0 0 20px;
+      font-size: clamp(2.25rem, 4vw, 3.5rem);
+      line-height: 1.12;
+      margin: 0 0 18px;
     }
 
-    .description {
-      font-size: 1.05rem;
-      color: var(--muted);
+    h2 {
+      font-size: clamp(1.6rem, 2.7vw, 2.15rem);
+      margin: 0 0 14px;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+      margin: 0 0 12px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .hero p {
+      color: #e2eaf0;
+      font-size: 1.12rem;
       max-width: 700px;
       margin-bottom: 0;
     }
 
+    /* Article collection */
+
     .articles {
       background: var(--light);
-      padding: 45px 0 70px;
-    }
-
-    .section-heading {
-      font-size: 1.3rem;
-      margin: 0 0 24px;
+      padding: 44px 0 60px;
+      flex: 1;
     }
 
     .article-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
+      gap: 16px;
+      margin-top: 22px;
     }
 
     .article-card {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 30px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
 
-.article-card .read-button {
-  margin-top: auto;
-}
-
-    .article-meta {
-      color: var(--muted);
-      font-size: 0.8rem;
+    .article-category {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: .75rem;
+      font-weight: 700;
       margin: 0 0 14px;
-    }
-
-    .article-card h3 {
-      font-size: 1.65rem;
-      line-height: 1.25;
-      letter-spacing: -0.035em;
-      margin: 0 0 12px;
-    }
-
-    .article-subtitle {
-      font-weight: 600;
-      font-size: 0.95rem;
-      margin: 0 0 16px;
     }
 
     .article-summary {
       color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 24px;
+      font-size: .98rem;
+      margin: 0 0 24px;
+    }
+
+    .article-meta {
+      color: var(--muted);
+      font-size: .85rem;
+      margin: auto 0 14px;
     }
 
     .read-button {
       display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
       background: var(--text);
       color: white;
-      padding: 11px 22px;
-      border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.9rem;
-      transition: background 0.2s ease;
+      font-size: .9rem;
+      border: 1px solid transparent;
     }
 
     .read-button:hover {
       background: var(--accent);
     }
 
-    a:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-    }
+    /* Footer */
 
     footer {
-      padding: 36px 0;
+      padding: 30px 0;
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: .9rem;
     }
+
+    /* Mobile layout */
 
     @media (max-width: 760px) {
       .nav {
-        align-items: flex-start;
         flex-direction: column;
+        align-items: flex-start;
         padding: 20px 0;
         gap: 12px;
       }
 
       nav {
-        gap: 20px;
+        gap: 12px 18px;
       }
 
-      .blog-intro {
-        padding: 45px 0;
+      .hero {
+        padding: 32px 0;
+      }
+
+      .articles {
+        padding: 34px 0;
       }
 
       .article-grid {
@@ -211,7 +246,13 @@
       }
 
       .article-card {
-        padding: 24px;
+        padding: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
       }
     }
   </style>
@@ -219,65 +260,71 @@
 
 <body>
 
+  <a class="skip" href="#main">Skip to main content</a>
+
   <header>
     <div class="container nav">
-      <a class="brand" href="/">headwaters.</a>
+
+      <a class="brand" href="/" aria-label="Headwaters home">
+        headwaters.
+      </a>
 
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
-        <a href="/resume.html">Resume</a>
-        <a href="/portfolio.html">Portfolio</a>
+        <a href="/services.html">Services</a>
+        <a href="/work.html">My Work</a>
+        <a href="/about.html">About</a>
         <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/services.html#contact">Contact</a>
       </nav>
+
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
 
-    <section class="container blog-intro"
-             aria-labelledby="page-title">
-
-      <p class="eyebrow">
-        Learning Design &amp; Performance
-      </p>
-
-      <h1 id="page-title">The Blog</h1>
-
-      <p class="description">
-        Thoughts, experiments, and reflections on
-        instructional design, technology, professional
-        growth, and what's possible.
-      </p>
-
-    </section>
-
-    <section class="articles"
-             aria-labelledby="articles-heading">
-
+    <section class="hero" aria-labelledby="page-title">
       <div class="container">
 
-        <h2 class="section-heading" id="articles-heading">
-          Recent Articles
-        </h2>
+        <h1 id="page-title">Insights &amp; Reflections</h1>
 
-        
+        <p>
+          What I'm learning, exploring, and discovering
+          through my work in instructional design and training.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="articles" aria-labelledby="articles-heading">
+      <div class="container">
+
+        <h2 id="articles-heading">Recent Articles</h2>
+
         <div class="article-grid">
+
+          <!-- ADD FUTURE ARTICLES HERE, NEWEST FIRST -->
 
           <!-- DECEMBER 4, 2026 -->
 
           <article class="article-card">
 
-            <p class="article-meta">
-              <time datetime="2026-12-04">
-                December 4, 2026
-              </time>
-              · Learning Strategy
+            <p class="article-category">
+              Project Reflections
             </p>
 
             <h3>I Found a New Tool. Now I Need a Problem.</h3>
 
             <p class="article-summary">
-              It's a little ironic that a project I started because I wanted to experiment with an authoring tool has brought me right back to the fundamentals of instructional design.
+              How experimenting with a new authoring tool
+              brought me back to the fundamentals of
+              instructional design.
+            </p>
+
+            <p class="article-meta">
+              <time datetime="2026-12-04">
+                December 4, 2026
+              </time>
             </p>
 
             <a class="read-button"
@@ -292,23 +339,22 @@
 
           <article class="article-card">
 
-            <p class="article-meta">
-              <time datetime="2026-11-29">
-                November 29, 2026
-              </time>
-              · Professional Development
+            <p class="article-category">
+              Instructional Design &amp; Training
             </p>
 
             <h3>Building a Design Eye</h3>
 
-            <p class="article-subtitle">
-              Finding inspiration in other designers' work.
+            <p class="article-summary">
+              How learning from other designers led me
+              to explore vibe coding and rethink
+              what's possible.
             </p>
 
-            <p class="article-summary">
-              How exploring the work of other instructional
-              designers led me to experiment with vibe coding
-              and expand my understanding of what's possible.
+            <p class="article-meta">
+              <time datetime="2026-11-29">
+                November 29, 2026
+              </time>
             </p>
 
             <a class="read-button"
@@ -319,13 +365,8 @@
 
           </article>
 
-          <!-- ADD FUTURE ARTICLES ABOVE EXISTING ARTICLES -->
-
-
         </div>
-
       </div>
-
     </section>
 
   </main>
